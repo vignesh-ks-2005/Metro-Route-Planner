@@ -20,9 +20,3 @@ A C++ command-line application that simulates a metro network with 50 stations a
   - `main.cpp` for user interface and input/output
 
 ---
-
-## 📁 File Structure
-
-# Metro-Route-Planner
-# Metro-Route-Planner
-# Metro-Route-Planner
